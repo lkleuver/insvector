@@ -1,0 +1,1 @@
+simple claude generated tool to inspect vector tiles
