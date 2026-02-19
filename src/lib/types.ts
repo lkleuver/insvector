@@ -34,5 +34,3 @@ export interface FetchResult {
   errors: { coord: TileCoord; message: string }[];
   totalFeatures: number;
 }
-
-export type PickerState = "idle" | "picking_sw" | "picking_ne";

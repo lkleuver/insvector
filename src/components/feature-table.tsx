@@ -1,7 +1,6 @@
 "use client";
 
 import {
-  Table,
   TableBody,
   TableCell,
   TableHead,
@@ -9,7 +8,6 @@ import {
   TableRow,
 } from "@/components/ui/table";
 import { Badge } from "@/components/ui/badge";
-import { ScrollArea } from "@/components/ui/scroll-area";
 import type { ParsedFeature } from "@/lib/types";
 
 interface FeatureTableProps {
@@ -27,8 +25,8 @@ export function FeatureTable({ features }: FeatureTableProps) {
   ).sort();
 
   return (
-    <ScrollArea className="h-[500px]">
-      <Table>
+    <div className="overflow-auto max-h-[500px]">
+      <table className="w-max min-w-full caption-bottom text-sm">
         <TableHeader>
           <TableRow>
             <TableHead className="w-[80px]">Type</TableHead>
@@ -53,7 +51,7 @@ export function FeatureTable({ features }: FeatureTableProps) {
             </TableRow>
           ))}
         </TableBody>
-      </Table>
-    </ScrollArea>
+      </table>
+    </div>
   );
 }
