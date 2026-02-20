@@ -8,6 +8,7 @@ import { TileUrlInput } from "@/components/tile-url-input";
 import { FeatureResults } from "@/components/feature-results";
 import { useBboxPicker } from "@/hooks/use-bbox-picker";
 import { fetchTilesInBBox } from "@/lib/tile-fetcher";
+import { Logo } from "@/components/logo";
 import type { FetchResult } from "@/lib/types";
 
 const URLS_KEY = "insvector:recentUrls";
@@ -117,7 +118,10 @@ export default function Home() {
 
   return (
     <div className="min-h-screen p-4 md:p-6">
-      <h1 className="text-2xl font-bold mb-4">Insvector — Vector Tile Inspector</h1>
+      <h1 className="text-2xl font-bold mb-4 flex items-center gap-3">
+        <Logo size={36} />
+        <span>Insvector Gadget <span className="font-normal text-muted-foreground">— Vector Tile Inspector</span></span>
+      </h1>
       <div className="grid grid-cols-1 md:grid-cols-[2fr_3fr] gap-4 h-[calc(100vh-8rem)]">
         {/* Left: Map */}
         <Card className="overflow-hidden">

@@ -13,7 +13,7 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Insvector — Vector Tile Inspector",
+  title: "Insvector Gadget — Vector Tile Inspector",
   description: "Inspect vector tile (PBF) data within a bounding box",
 };
 
